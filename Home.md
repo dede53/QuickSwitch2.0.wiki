@@ -6,6 +6,12 @@ QuickSwitch ist eine Hausautomatisierungs Software für den Raspberry Pi und all
 ***
 
 ###Funktionen
-* schalten von Funksteckdosen vieler Hersteller
+* PC und Smartphone abhängige Ansicht
+* Schalten von Funksteckdosen vieler Hersteller (u.a.: FRITZ!DECT 200 )
 * Speichern und verwalten von Temperaturen
-* dimmen von GPIOs des Raspberry Pi
+* Dimmen von GPIOs des Raspberry Pi
+* Countdowns von Geräten (schalten von Geräten nach einer gewissen Zeit)
+* Zeit und Ereignissteuerung
+* Benutzer abhängige Inhalte
+* Anrufliste aus der Fritzbox
+* ...
