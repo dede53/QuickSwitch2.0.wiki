@@ -5,5 +5,6 @@
 * Geräte anlegen
 * Gruppen anlegen
 * Sensoren anlegen
+
 ### Schnittstellen
 * URL GET
