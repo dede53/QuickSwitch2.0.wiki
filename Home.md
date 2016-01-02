@@ -14,4 +14,6 @@ QuickSwitch ist eine webbasierte Hausautomatisierungs Software für den Raspberr
 * Zeit und Ereignissteuerung
 * Benutzer abhängige Inhalte
 * Anrufliste aus der Fritzbox
+* Chat
+* Synchronisierte Status zwischhen den Geräten
 * ...
