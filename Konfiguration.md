@@ -1,3 +1,5 @@
+Der Zugang zu der Konfigutarion wird nur angezeigt wenn als aktueller Benutzer "Admin" ausgewählt ist! Für alle anderen Benutzer wird der Zugang ausgeblendet um Platz auf der Oberfläche zu sparen.
+
 ### Räume anlegen
 Wechseln sie in die Einstellungen und dann zu den Räumen.
 Hier können sie nach einem Klick auf "Neuen Raum anlegen" den Namen für den Raum festlegen. Anschließend speichern und für jeden Raum wiederholen.
