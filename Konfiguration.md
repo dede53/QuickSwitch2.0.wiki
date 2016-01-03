@@ -1,4 +1,4 @@
-Der Zugang zu der Konfigutarion wird nur angezeigt wenn als aktueller Benutzer "Admin" ausgewählt ist! Für alle anderen Benutzer wird der Zugang ausgeblendet um Platz auf der Oberfläche zu sparen.
+Der Zugang zu der Konfiguration wird nur angezeigt wenn als aktueller Benutzer "Admin" ausgewählt ist! Für alle anderen Benutzer wird der Zugang ausgeblendet um Platz auf der Oberfläche zu sparen.
 
 ### Räume anlegen
 Wechseln sie in die Einstellungen und dann zu den Räumen.
