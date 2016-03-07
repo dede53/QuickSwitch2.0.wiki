@@ -1,4 +1,5 @@
 ### [Home](https://github.com/dede53/QuickSwitch2.0/wiki)
+### [Installation](https://github.com/dede53/QuickSwitch2.0/wiki/Installation)
 ### [Konfiguration](https://github.com/dede53/QuickSwitch2.0/wiki/Konfiguration)
 * [Räume anlegen](https://github.com/dede53/QuickSwitch2.0/wiki/Konfiguration#r%C3%A4ume-anlegen)
 * [Geräte anlegen](https://github.com/dede53/QuickSwitch2.0/wiki/Konfiguration#ger%C3%A4te-anlegen)
